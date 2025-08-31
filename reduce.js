@@ -1,0 +1,1 @@
+// reduce somporke chatgpt use kore jante hobe
